@@ -1,0 +1,76 @@
+================================================================================
+                    🧪 TEST RESULTS - EXPENSE INSERTION TEST
+================================================================================
+
+📊 SUMMARY
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ Total Tests:        6                                                       │
+│ Passed:            ✅ 6 (100%)                                              │
+│ Failed:            ❌ 0 (0%)                                                │
+│ Skipped:           ⏭️  0 (0%)                                               │
+│ Duration:          ⏱️  0.095s                                               │
+├─────────────────────────────────────────────────────────────────────────────┤
+│ Status:            🎉 BUILD SUCCESSFUL                                      │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+📱 TEST ENVIRONMENT
+  Device:      Small_Phone (AVD) - Android 7.1.1
+  Runner:      androidx.test.runner.AndroidJUnitRunner
+  Build Tool:  Gradle 8.13
+  Timestamp:   5 Dec 2025, 21:28:18
+
+================================================================================
+                              DETAILED TEST RESULTS
+================================================================================
+
+🔍 ExpenseInsertionTest (5 tests) - ✅ 100% SUCCESS
+
+  ✅ [0.031s] testExpenseInsertion_DataRetrievalCorrect
+     └─ Verifies that inserted data is correctly retrieved from the database
+     
+  ✅ [0.029s] testMultipleExpensesInsertion
+     └─ Tests insertion of multiple expenses for the same user
+     
+  ✅ [0.005s] testExpenseInsertion_SuccessfullyInserted
+     └─ Confirms that the Expense object is properly registered with valid ID
+     
+  ✅ [0.005s] testExpenseInsertion_WithDifferentCategories
+     └─ Tests insertion with all 4 categories (Nourriture, Transport, Loisir, Autre)
+     
+  ✅ [0.005s] testExpenseInsertion_NoErrorOnValidData
+     └─ Ensures no exceptions are raised during insertion
+
+🔍 ExampleInstrumentedTest (1 test) - ✅ 100% SUCCESS
+
+  ✅ [0.020s] useAppContext
+     └─ Validates app context
+
+================================================================================
+                                VALIDATION CHECKLIST
+================================================================================
+
+✅ L'objet Expense est bien enregistré
+   └─ Confirmed by testExpenseInsertion_SuccessfullyInserted
+
+✅ Les données insérées sont correctement restituées lors de la lecture
+   └─ Confirmed by testExpenseInsertion_DataRetrievalCorrect
+
+✅ Aucune erreur n'intervient lors de l'opération
+   └─ Confirmed by testExpenseInsertion_NoErrorOnValidData
+
+================================================================================
+                              REPORT LOCATIONS
+================================================================================
+
+📄 HTML Report:
+   📍 app/build/reports/androidTests/connected/debug/index.html
+   📍 app/build/reports/androidTests/connected/debug/com.example.easybudget.html
+   📍 app/build/reports/androidTests/connected/debug/com.example.easybudget.ExpenseInsertionTest.html
+
+📋 XML Results:
+   📍 app/build/outputs/androidTest-results/connected/debug/TEST-*.xml
+
+🔧 Console Log:
+   📍 test_results_console.log
+
+================================================================================

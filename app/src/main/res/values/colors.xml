@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Material Design 3 Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Brand Colors (Modern Blue-Purple Gradient) -->
+    <color name="primary">#5E5FE8</color>
+    <color name="primary_dark">#3D3DE3</color>
+    <color name="secondary">#1ABFB4</color>
+    <color name="tertiary">#FF6B9D</color>
+    
+    <!-- Surface Colors -->
+    <color name="surface">#121212</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_light_secondary">#F8F9FA</color>
+    <color name="surface_light_tertiary">#F0F2F5</color>
+    
+    <!-- Status Colors (Updated) -->
+    <color name="error">#FF5252</color>
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    
+    <!-- Budget Status Colors (Modern) -->
+    <color name="budget_green">#10B981</color>
+    <color name="budget_orange">#F59E0B</color>
+    <color name="budget_red">#EF4444</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1F2937</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_tertiary">#9CA3AF</color>
+    <color name="text_disabled">#D1D5DB</color>
+    
+    <!-- Light Mode Base -->
+    <color name="primary_light">#E8E8FF</color>
+    <color name="secondary_light">#E0F7F5</color>
+    <color name="gray_light">#F3F4F6</color>
+</resources>

@@ -1,0 +1,74 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Modern Material Design 3 Theme -->
+    <style name="Base.Theme.EasyBudget" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorTertiary">@color/tertiary</item>
+        
+        <!-- Background & Surface -->
+        <item name="android:colorBackground">@color/surface_light_secondary</item>
+        <item name="colorSurface">@color/surface_light</item>
+        
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_secondary</item>
+        
+        <!-- Status Colors -->
+        <item name="colorError">@color/error</item>
+        
+        <!-- Material Components -->
+        <item name="materialButtonStyle">@style/Widget.EasyBudget.Button</item>
+        <item name="textInputStyle">@style/Widget.EasyBudget.TextInputLayout</item>
+        <item name="materialCardViewStyle">@style/Widget.EasyBudget.CardView</item>
+        
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.EasyBudget" parent="Base.Theme.EasyBudget" />
+
+    <!-- Modern Button Style -->
+    <style name="Widget.EasyBudget.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingHorizontal">24dp</item>
+        <item name="android:paddingVertical">14dp</item>
+        <item name="backgroundTint">@color/primary</item>
+    </style>
+
+    <!-- Modern TextInputLayout -->
+    <style name="Widget.EasyBudget.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="boxStrokeColor">@color/gray_light</item>
+        <item name="boxStrokeWidth">1dp</item>
+    </style>
+
+    <!-- Modern TextInputEditText -->
+    <style name="Widget.EasyBudget.TextInputEditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <!-- Modern CardView -->
+    <style name="Widget.EasyBudget.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="android:elevation">0dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="strokeColor">@color/gray_light</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <!-- Floating Action Button -->
+    <style name="Widget.EasyBudget.FloatingActionButton" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/secondary</item>
+        <item name="android:elevation">6dp</item>
+    </style>
+</resources>
